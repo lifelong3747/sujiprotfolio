@@ -8,7 +8,8 @@ import { ContactForm } from "@/components/ContactForm";
 import { Footer } from "@/components/Footer";
 import { 
   Code, Layout, Smartphone, Database, Server, Cpu, 
-  Globe, Bot, MessageSquare, Brain, Terminal, Layers 
+  Globe, Bot, MessageSquare, Brain, Terminal, Layers,
+  Github, Mail, Code2
 } from "lucide-react";
 import { motion } from "framer-motion";
 
