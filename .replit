@@ -37,3 +37,9 @@ author = "agent"
 task = "shell.exec"
 args = "npm run dev"
 waitForPort = 5000
+
+[userenv]
+
+[userenv.shared]
+EMAIL_PASS = "ctvdlerhkldkxpxa"
+EMAIL_USER = "noteliohub@gmail.com"
